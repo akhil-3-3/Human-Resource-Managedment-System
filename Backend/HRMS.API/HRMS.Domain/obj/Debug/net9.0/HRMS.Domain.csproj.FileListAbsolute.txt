@@ -1,0 +1,11 @@
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\bin\Debug\net9.0\HRMS.Domain.deps.json
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\bin\Debug\net9.0\HRMS.Domain.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\bin\Debug\net9.0\HRMS.Domain.pdb
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\obj\Debug\net9.0\HRMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\obj\Debug\net9.0\HRMS.Domain.AssemblyInfoInputs.cache
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\obj\Debug\net9.0\HRMS.Domain.AssemblyInfo.cs
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\obj\Debug\net9.0\HRMS.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\obj\Debug\net9.0\HRMS.Domain.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\obj\Debug\net9.0\refint\HRMS.Domain.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\obj\Debug\net9.0\HRMS.Domain.pdb
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Domain\obj\Debug\net9.0\ref\HRMS.Domain.dll

@@ -1,0 +1,15 @@
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\HRMS.Application.csproj.AssemblyReference.cache
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\HRMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\HRMS.Application.AssemblyInfoInputs.cache
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\HRMS.Application.AssemblyInfo.cs
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\HRMS.Application.csproj.CoreCompileInputs.cache
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\bin\Debug\net9.0\HRMS.Application.deps.json
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\bin\Debug\net9.0\HRMS.Application.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\bin\Debug\net9.0\HRMS.Application.pdb
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\bin\Debug\net9.0\HRMS.Domain.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\bin\Debug\net9.0\HRMS.Domain.pdb
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\HRMS.App.83A5D7FA.Up2Date
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\HRMS.Application.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\refint\HRMS.Application.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\HRMS.Application.pdb
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Application\obj\Debug\net9.0\ref\HRMS.Application.dll

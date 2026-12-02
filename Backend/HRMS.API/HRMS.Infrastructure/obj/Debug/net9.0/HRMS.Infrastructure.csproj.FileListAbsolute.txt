@@ -1,0 +1,17 @@
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\HRMS.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\HRMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\HRMS.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\HRMS.Infrastructure.AssemblyInfo.cs
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\HRMS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\bin\Debug\net9.0\HRMS.Infrastructure.deps.json
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\bin\Debug\net9.0\HRMS.Infrastructure.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\bin\Debug\net9.0\HRMS.Infrastructure.pdb
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\bin\Debug\net9.0\HRMS.Application.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\bin\Debug\net9.0\HRMS.Domain.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\bin\Debug\net9.0\HRMS.Application.pdb
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\bin\Debug\net9.0\HRMS.Domain.pdb
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\HRMS.Inf.BA81F186.Up2Date
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\HRMS.Infrastructure.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\refint\HRMS.Infrastructure.dll
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\HRMS.Infrastructure.pdb
+C:\Users\Akhil\Desktop\HRMS.API\HRMS.Infrastructure\obj\Debug\net9.0\ref\HRMS.Infrastructure.dll

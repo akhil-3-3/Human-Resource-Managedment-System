@@ -1,0 +1,1366 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\controllers\\employeeattendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\controllers\\employeeattendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\controllers\\designationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\controllers\\designationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\iemployeeotpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\iemployeeotpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\ileaverequestsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\ileaverequestsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\ipayrollrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\ipayrollrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\iredisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\iredisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\isalarystructuresrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\isalarystructuresrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\repositories\\salarystructuresrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\repositories\\salarystructuresrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\repositories\\payrollrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\repositories\\payrollrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\repositories\\leaverequestsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\repositories\\leaverequestsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\repositories\\employeeattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\repositories\\employeeattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\repositories\\designationrepositoy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\repositories\\designationrepositoy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\repositories\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\repositories\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\salarystructures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\salarystructures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\controllers\\salarystructruescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\controllers\\salarystructruescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\controllers\\payrollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\controllers\\payrollcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\controllers\\leaverequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\controllers\\leaverequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\hrms.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\hrms.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\payrollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\payrollservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\addpayroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\addpayroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\payroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\payroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.infrastructure\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C77973D-DCFA-4B60-954E-591F80E70DB2}|HRMS.Infrastructure\\HRMS.Infrastructure.csproj|solutionrelative:hrms.infrastructure\\data\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\salarystructuresservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\salarystructuresservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\leaveresponseempdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\leaveresponseempdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\leaverequestsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\leaverequestsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\redisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\redisservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\employeeotpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\employeeotpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\leavetypesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\leavetypesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\leaverequestsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\leaverequestsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\leaverequestreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\leaverequestreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\userwithrolename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\userwithrolename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\employeeattendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\employeeattendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\iemployeeattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\iemployeeattendancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\employeeattendanceoverviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\employeeattendanceoverviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\employeewithsalarydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\employeewithsalarydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\salarystructuresdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\salarystructuresdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\employeesalarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\employeesalarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\leavebalanceallocationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\leavebalanceallocationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\employeeattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\employeeattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\employeeattendancedto2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\employeeattendancedto2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\employeeattendancesummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\employeeattendancesummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\employeeattendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\employeeattendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\idashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\idashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\verifyemailotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\verifyemailotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\emailotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\emailotpdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AB981F59-3A61-4ABB-B7AE-F1CD89ECEF10}|HRMS.API\\HRMS.API.csproj|solutionrelative:hrms.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\designationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\designationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\dashboarddetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\dashboarddetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\hrms.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\hrms.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\designationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\designationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\interfaces\\idesignationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\interfaces\\idesignationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\designations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\designations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\dtos\\documentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\dtos\\documentsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.domain\\entities\\documents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCBD7910-78A6-46C9-8738-DC913732CCCF}|HRMS.Domain\\HRMS.Domain.csproj|solutionrelative:hrms.domain\\entities\\documents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|c:\\users\\akhil\\desktop\\hrms.api\\hrms.application\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7764E589-0049-4D47-A433-AC27B9A930E7}|HRMS.Application\\HRMS.Application.csproj|solutionrelative:hrms.application\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 239,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "HRMS.API\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T16:11:52.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DesignationController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\DesignationController.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Controllers\\DesignationController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\DesignationController.cs",
+              "RelativeToolTip": "HRMS.API\\Controllers\\DesignationController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T08:02:01.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeAttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\EmployeeAttendanceController.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Controllers\\EmployeeAttendanceController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\EmployeeAttendanceController.cs",
+              "RelativeToolTip": "HRMS.API\\Controllers\\EmployeeAttendanceController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAwKAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T08:27:15.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "HRMS.API\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAkwKsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T12:38:02.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "HRMS.API\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T16:11:50.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PagedResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\PagedResponse.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\PagedResponse.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\PagedResponse.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\PagedResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T07:30:12.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmployeeOtpService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IEmployeeOtpService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IEmployeeOtpService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IEmployeeOtpService.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IEmployeeOtpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:40:09.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T07:16:36.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ILeaveRequestsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\ILeaveRequestsRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\ILeaveRequestsRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\ILeaveRequestsRepository.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\ILeaveRequestsRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T05:35:11.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IPayRollRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IPayRollRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IPayRollRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IPayRollRepository.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IPayRollRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T05:49:32.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRedisService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IRedisService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IRedisService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IRedisService.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IRedisService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:38:26.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ISalaryStructuresRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\ISalaryStructuresRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\ISalaryStructuresRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\ISalaryStructuresRepository.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\ISalaryStructuresRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:55:01.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T12:44:59.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "HRMS.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T13:14:23.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SalaryStructuresRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\SalaryStructuresRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Repositories\\SalaryStructuresRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\SalaryStructuresRepository.cs*",
+              "RelativeToolTip": "HRMS.Infrastructure\\Repositories\\SalaryStructuresRepository.cs*",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:29:40.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PayRollRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\PayRollRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Repositories\\PayRollRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\PayRollRepository.cs",
+              "RelativeToolTip": "HRMS.Infrastructure\\Repositories\\PayRollRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:16:13.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LeaveRequestsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\LeaveRequestsRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Repositories\\LeaveRequestsRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\LeaveRequestsRepository.cs*",
+              "RelativeToolTip": "HRMS.Infrastructure\\Repositories\\LeaveRequestsRepository.cs*",
+              "ViewState": "AgIAAJQDAAAAAAAAAAAxwJADAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T12:49:20.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\EmployeeRepository.cs*",
+              "RelativeToolTip": "HRMS.Infrastructure\\Repositories\\EmployeeRepository.cs*",
+              "ViewState": "AgIAAJABAAAAAAAAAAAYwFEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T13:36:09.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeeAttendanceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\EmployeeAttendanceRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Repositories\\EmployeeAttendanceRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\EmployeeAttendanceRepository.cs",
+              "RelativeToolTip": "HRMS.Infrastructure\\Repositories\\EmployeeAttendanceRepository.cs",
+              "ViewState": "AgIAAJEBAAAAAAAAAADwv4ABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T06:46:41.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DesignationRepositoy.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\DesignationRepositoy.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Repositories\\DesignationRepositoy.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\DesignationRepositoy.cs",
+              "RelativeToolTip": "HRMS.Infrastructure\\Repositories\\DesignationRepositoy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T07:56:13.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "RelativeToolTip": "HRMS.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAUwBYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T16:04:50.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DashboardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\DashboardRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Repositories\\DashboardRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Repositories\\DashboardRepository.cs",
+              "RelativeToolTip": "HRMS.Infrastructure\\Repositories\\DashboardRepository.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAIUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T13:57:35.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\UserService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\UserService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwBoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T11:36:37.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "HRMS.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAmwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T12:53:04.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SalaryStructures.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\SalaryStructures.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\SalaryStructures.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\SalaryStructures.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\SalaryStructures.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T12:13:25.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SalaryStructruesController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\SalaryStructruesController.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Controllers\\SalaryStructruesController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\SalaryStructruesController.cs",
+              "RelativeToolTip": "HRMS.API\\Controllers\\SalaryStructruesController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T12:00:44.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PayRollController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\PayRollController.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Controllers\\PayRollController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\PayRollController.cs",
+              "RelativeToolTip": "HRMS.API\\Controllers\\PayRollController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAcwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T15:43:54.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LeaveRequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\LeaveRequestsController.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Controllers\\LeaveRequestsController.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Controllers\\LeaveRequestsController.cs",
+              "RelativeToolTip": "HRMS.API\\Controllers\\LeaveRequestsController.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAwLcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T05:21:32.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Program.cs",
+              "RelativeDocumentMoniker": "HRMS.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\Program.cs",
+              "RelativeToolTip": "HRMS.API\\Program.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAAL0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T16:42:21.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HRMS.API.http",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\HRMS.API.http",
+              "RelativeDocumentMoniker": "HRMS.API\\HRMS.API.http",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\HRMS.API.http",
+              "RelativeToolTip": "HRMS.API\\HRMS.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-11-29T13:34:07.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PayRollService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\PayRollService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\PayRollService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\PayRollService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\PayRollService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIA2wCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T06:04:56.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AddPayroll.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\AddPayroll.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\AddPayroll.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\AddPayroll.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\AddPayroll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T12:30:19.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Data\\DbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "HRMS.Infrastructure\\Data\\DbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Infrastructure\\Data\\DbConnectionFactory.cs",
+              "RelativeToolTip": "HRMS.Infrastructure\\Data\\DbConnectionFactory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T13:58:20.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PayRoll.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\PayRoll.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\PayRoll.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\PayRoll.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\PayRoll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:23:21.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SalaryStructuresService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\SalaryStructuresService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\SalaryStructuresService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\SalaryStructuresService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\SalaryStructuresService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAhwDkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:56:22.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LeaveResponseEmpDto.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveResponseEmpDto.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\LeaveResponseEmpDto.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveResponseEmpDto.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\LeaveResponseEmpDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T12:21:52.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LeaveRequestsServices.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\LeaveRequestsServices.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\LeaveRequestsServices.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\LeaveRequestsServices.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\LeaveRequestsServices.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAApwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T05:34:58.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\TokenService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\TokenService.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAApwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T05:27:06.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EmployeeOtpService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\EmployeeOtpService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\EmployeeOtpService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\EmployeeOtpService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\EmployeeOtpService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:40:31.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RedisService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\RedisService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\RedisService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\RedisService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\RedisService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:14:09.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LeaveTypesDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveTypesDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\LeaveTypesDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveTypesDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\LeaveTypesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T13:14:37.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LeaveRequestsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveRequestsDto.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\LeaveRequestsDto.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveRequestsDto.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\LeaveRequestsDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA2wCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T05:32:11.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LeaveRequestReportDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveRequestReportDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\LeaveRequestReportDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveRequestReportDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\LeaveRequestReportDTO.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T06:49:53.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:09:41.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UserWithRoleName.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\UserWithRoleName.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\UserWithRoleName.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\UserWithRoleName.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\UserWithRoleName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T12:54:33.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Departments.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\Departments.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\Departments.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\Departments.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\Departments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T12:50:59.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA4wCcAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T12:21:13.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\Employee.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T12:17:23.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "EmployeeAttendanceService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\EmployeeAttendanceService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\EmployeeAttendanceService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\EmployeeAttendanceService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\EmployeeAttendanceService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAawGAAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T08:33:46.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IEmployeeAttendanceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IEmployeeAttendanceRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IEmployeeAttendanceRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IEmployeeAttendanceRepository.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IEmployeeAttendanceRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA0wCkAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T08:30:15.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "EmployeeAttendanceOverviewDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeAttendanceOverviewDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\EmployeeAttendanceOverviewDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeAttendanceOverviewDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\EmployeeAttendanceOverviewDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T07:13:37.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "EmployeeWithSalaryDetails.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\EmployeeWithSalaryDetails.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\EmployeeWithSalaryDetails.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\EmployeeWithSalaryDetails.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\EmployeeWithSalaryDetails.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T12:17:22.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T11:05:31.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "SalaryStructuresDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\SalaryStructuresDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\SalaryStructuresDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\SalaryStructuresDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\SalaryStructuresDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T11:28:59.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "EmployeeSalaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeSalaryDto.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\EmployeeSalaryDto.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeSalaryDto.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\EmployeeSalaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T12:39:06.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "RegisterRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\RegisterRequestDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\RegisterRequestDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\RegisterRequestDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\RegisterRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T12:21:05.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\EmailService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAApwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:22:45.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LeaveBalanceAllocationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveBalanceAllocationDto.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\LeaveBalanceAllocationDto.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\LeaveBalanceAllocationDto.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\LeaveBalanceAllocationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:34:44.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "EmployeeAttendance.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\EmployeeAttendance.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\EmployeeAttendance.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\EmployeeAttendance.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\EmployeeAttendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T08:25:52.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "EmployeeAttendanceDTO2.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeAttendanceDTO2.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\EmployeeAttendanceDTO2.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeAttendanceDTO2.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\EmployeeAttendanceDTO2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T07:29:27.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "EmployeeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\EmployeeDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\EmployeeDTO.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T11:05:17.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "EmployeeAttendanceSummary.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\EmployeeAttendanceSummary.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\EmployeeAttendanceSummary.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\EmployeeAttendanceSummary.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\EmployeeAttendanceSummary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T08:33:11.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "EmployeeAttendanceDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeAttendanceDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\EmployeeAttendanceDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmployeeAttendanceDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\EmployeeAttendanceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T07:00:06.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IDepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IDepartmentRepository.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T16:10:18.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwDoAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T16:10:31.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IDashboardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IDashboardRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IDashboardRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IDashboardRepository.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IDashboardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T12:51:27.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "VerifyEmailOtpDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\VerifyEmailOtpDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\VerifyEmailOtpDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\VerifyEmailOtpDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\VerifyEmailOtpDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T11:08:22.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\appsettings.json",
+              "RelativeDocumentMoniker": "HRMS.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.API\\appsettings.json",
+              "RelativeToolTip": "HRMS.API\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-21T06:12:34.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "EmailOtpDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmailOtpDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\EmailOtpDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\EmailOtpDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\EmailOtpDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:51:30.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "DesignationService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\DesignationService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\DesignationService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\DesignationService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\DesignationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T08:01:29.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "DashboardDetails.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\DashboardDetails.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\DashboardDetails.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\DashboardDetails.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\DashboardDetails.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T05:28:18.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:25:01.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "HRMS.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\HRMS.Application.csproj",
+              "RelativeDocumentMoniker": "HRMS.Application\\HRMS.Application.csproj",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\HRMS.Application.csproj",
+              "RelativeToolTip": "HRMS.Application\\HRMS.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T06:09:52.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "DesignationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\DesignationDTO.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\DesignationDTO.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\DesignationDTO.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\DesignationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T08:00:29.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "IDesignationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IDesignationRepository.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Interfaces\\IDesignationRepository.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Interfaces\\IDesignationRepository.cs",
+              "RelativeToolTip": "HRMS.Application\\Interfaces\\IDesignationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T07:58:40.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Designations.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\Designations.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\Designations.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\Designations.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\Designations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T07:58:18.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "DocumentsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\DocumentsDto.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\DTOs\\DocumentsDto.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\DTOs\\DocumentsDto.cs",
+              "RelativeToolTip": "HRMS.Application\\DTOs\\DocumentsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T07:10:02.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Documents.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\Documents.cs",
+              "RelativeDocumentMoniker": "HRMS.Domain\\Entities\\Documents.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Domain\\Entities\\Documents.cs",
+              "RelativeToolTip": "HRMS.Domain\\Entities\\Documents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T07:05:15.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "DashboardService.cs",
+              "DocumentMoniker": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\DashboardService.cs",
+              "RelativeDocumentMoniker": "HRMS.Application\\Services\\DashboardService.cs",
+              "ToolTip": "C:\\Users\\Akhil\\Desktop\\HRMS.API\\HRMS.Application\\Services\\DashboardService.cs",
+              "RelativeToolTip": "HRMS.Application\\Services\\DashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T05:14:07.173Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
